@@ -23,4 +23,9 @@ public class SaController {
         list.add(greeting2);
         return list;
     }
+
+    @GetMapping
+    public String afficherMessage(){
+        return "Analyse de sentiment permet de detecter les avis des utilisateurs";
+    }
 }
