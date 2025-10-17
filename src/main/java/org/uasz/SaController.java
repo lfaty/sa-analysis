@@ -26,7 +26,6 @@ public class SaController {
 
     @GetMapping
     public String afficherMessage(){
-        return "Analyse de sentiement";
+        return "Analyse de sentiment permet de detecter les avis des utilisateurs";
     }
-
 }
